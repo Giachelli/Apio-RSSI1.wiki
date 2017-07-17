@@ -25,7 +25,7 @@ Apio General
 Apio General è una scheda elettronica con un canale di comunicazione wireless integrato e diversi pin di I/O, interamente programmabile attraverso l'IDE Arduino.
  
 Specifiche tecniche:
-
+![](https://github.com/Giachelli/Apio-RSSI1/blob/master/img/Schermata%202017-07-13%20alle%2018.08.29.jpg)
  
 
 Dopo aver mostrato tecnicamente questi oggetti, passiamo a come li ho utilizzati nel mio progetto.
