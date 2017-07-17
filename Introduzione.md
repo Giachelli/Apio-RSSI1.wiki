@@ -19,13 +19,15 @@ E’ stato creato per superare i limiti imposti dal gran numero di protocolli pe
 Apio Dongle  è un microcontrollore progettato per essere il coordinatore di una rete Apio Mesh. Viene consegnato come un dongle USB con il firmware pre-installato che permette la creazione, il controllo e il mantenimento della rete.
 ![](https://www.apio.cc/images/stories/virtuemart/product/nuovo_dongle18.png)
 Specifiche tecniche:
+![](https://github.com/Giachelli/Apio-RSSI1/blob/master/img/Schermata%202017-07-13%20alle%2018.08.29.jpg)
 
  
  # Apio General
 Apio General è una scheda elettronica con un canale di comunicazione wireless integrato e diversi pin di I/O, interamente programmabile attraverso l'IDE Arduino.
+![](https://www.apio.cc/images/generalFrontRetroVertical_senza_sfondo.png)
  
 Specifiche tecniche:
-![](https://github.com/Giachelli/Apio-RSSI1/blob/master/img/Schermata%202017-07-13%20alle%2018.08.29.jpg)
+https://github.com/Giachelli/Apio-RSSI1/blob/master/img/ApioGeneral.jpg
  
 
 Dopo aver mostrato tecnicamente questi oggetti, passiamo a come li ho utilizzati nel mio progetto.
