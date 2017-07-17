@@ -17,7 +17,7 @@ E’ stato creato per superare i limiti imposti dal gran numero di protocolli pe
 ![](https://camo.githubusercontent.com/882e948fab66cb8bacc6010a7f984e5b9f8384eb/687474703a2f2f7777772e6170696f2e63632f696d616765732f6769746875625f77696b692f6c61796f7574325f676174657761792e706e67) 
 Apio Dongle
 Apio Dongle  è un microcontrollore progettato per essere il coordinatore di una rete Apio Mesh. Viene consegnato come un dongle USB con il firmware pre-installato che permette la creazione, il controllo e il mantenimento della rete.
- 
+![](https://www.apio.cc/images/stories/virtuemart/product/nuovo_dongle18.png)
 Specifiche tecniche:
 
  
