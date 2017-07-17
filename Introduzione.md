@@ -7,9 +7,9 @@ Il loro prodotto si basa su un sistema operativo web (WebOS) che permette, trami
  # Come ho sviluppato il mio progetto?
 Per realizzare il mio progetto ho utilizzato alcuni prodotti hardware che è possibile acquistare dall’Apio Store:
 
-* -Apio Gateway
-* -Apio General
-* -Apio Dongle
+* Apio Gateway
+* Apio General
+* Apio Dongle
 
  # Apio Gateway
 Apio Getaway realizza una rete centralizzata, grazie alla versione locale di ApioOS, dove sono installati i vari driver che permettono la comunicazione con svariati dispositivi EnOcean, Zwave e Apio.
