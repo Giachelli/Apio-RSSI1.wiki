@@ -27,7 +27,7 @@ Apio General è una scheda elettronica con un canale di comunicazione wireless i
 ![](https://www.apio.cc/images/generalFrontRetroVertical_senza_sfondo.png)
  
 Specifiche tecniche:
-https://github.com/Giachelli/Apio-RSSI1/blob/master/img/ApioGeneral.jpg
+![](https://github.com/Giachelli/Apio-RSSI1/blob/master/img/ApioGeneral.jpg)
  
 
 Dopo aver mostrato tecnicamente questi oggetti, passiamo a come li ho utilizzati nel mio progetto.
